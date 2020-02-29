@@ -19,3 +19,6 @@ Welcome to the Eventum wiki!
 ## Google Sign-In
 * Integration setup: https://developers.google.com/identity/sign-in/android/start-integrating
 
+## Google Maps
+* Integration setup: https://developers.google.com/maps/documentation/android-sdk/start
+
