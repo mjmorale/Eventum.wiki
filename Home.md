@@ -14,4 +14,8 @@ Welcome to the Eventum wiki!
 * Authentication guide: https://firebase.google.com/docs/auth/android/firebaseui
 * Realtime Database guide: https://firebase.google.com/docs/database/android/start
 * Firestore guide: https://firebase.google.com/docs/firestore/quickstart
+* Firebase authentication using Google Sign-in: https://firebase.google.com/docs/auth/android/google-signin
+
+## Google Sign-In
+* Integration setup: https://developers.google.com/identity/sign-in/android/start-integrating
 
