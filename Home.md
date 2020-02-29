@@ -1,5 +1,5 @@
 Welcome to the Eventum wiki!
 
-Useful links:
+# Useful links:
 
-https://developer.android.com/guide
+Android development guide: https://developer.android.com/guide
