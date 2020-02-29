@@ -1,6 +1,6 @@
 Welcome to the Eventum wiki!
 
-# Useful links:
+# Useful links
 
 ## Android
 * Android development guide: https://developer.android.com/guide
@@ -21,4 +21,9 @@ Welcome to the Eventum wiki!
 
 ## Google Maps
 * Integration setup: https://developers.google.com/maps/documentation/android-sdk/start
+
+# Code convention
+
+## Branch name
+When working on a task from a git branch, use the following naming convention : `{issue number}-{task name}`. For example, working on the `login` task with an issue number `17` would give the branch `17-login`.
 
