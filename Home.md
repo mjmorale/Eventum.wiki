@@ -12,7 +12,9 @@ Welcome to the Eventum wiki!
 * API reference: https://developer.android.com/jetpack
 * Navigation Principles: https://developer.android.com/guide/navigation/navigation-principles
 * User Location: https://developer.android.com/training/location
+* User Interface: https://developer.android.com/guide/topics/ui
 
+### Useful APIs
 * Data Bindings: https://developer.android.com/topic/libraries/data-binding
   - The Data Binding Library is a support library that allows you to bind UI components in your layouts to data sources in your app using a declarative format rather than programmatically.
 
