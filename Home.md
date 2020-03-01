@@ -26,6 +26,9 @@ Welcome to the Eventum wiki!
 * View Bindings: https://developer.android.com/topic/libraries/view-binding
   - View binding is a feature that allows you to more easily write code that interacts with views. An instance of a binding class contains direct references to all views that have an ID in the corresponding layout. In most cases, view binding replaces `findViewById`.
 
+* WorkManager: https://developer.android.com/topic/libraries/architecture/workmanager
+  - The WorkManager API makes it easy to schedule deferrable, asynchronous tasks that are expected to run even if the app exits or device restarts.
+
 
 ## Google Firebase
 * Firebase setup: https://firebase.google.com/docs/android/setup
