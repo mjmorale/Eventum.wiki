@@ -13,6 +13,7 @@ Welcome to the Eventum wiki!
 * Navigation Principles: https://developer.android.com/guide/navigation/navigation-principles
 * User Location: https://developer.android.com/training/location
 * User Interface: https://developer.android.com/guide/topics/ui
+* Share Sheet: https://developer.android.com/training/sharing/send
 
 ### Useful APIs
 * Data Bindings: https://developer.android.com/topic/libraries/data-binding
